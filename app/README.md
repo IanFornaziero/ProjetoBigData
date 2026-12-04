@@ -24,6 +24,20 @@ Sem secrets, a página Desempenho funciona com as métricas históricas versiona
 
 Referências oficiais: [deploy](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy), [dependências](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies) e [secrets](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/secrets-management).
 
+### Supabase funciona localmente, mas falha no Cloud
+
+Uma conexão direta (`db.<PROJETO>.supabase.co:5432`) pode depender de IPv6. Se o erro no Cloud indicar rede inacessível, DNS ou timeout, confira no Supabase **Connect → Session pooler**: esse modo permite IPv4 e usa host de pooler e porta 5432. Copie o host exato mostrado no projeto; não basta trocar a porta.
+
+Para preservar o acesso de leitura do painel, use o usuário `anp_painel.<REFERENCIA_DO_PROJETO>` com a senha do próprio `anp_painel`, em vez de substituir pelo usuário administrador do exemplo do Supabase. Atualize somente `SUPABASE_READONLY_DB_URL` nos Secrets do Streamlit e reinicie o app. Além de URI PostgreSQL, o psycopg aceita o formato de parâmetros abaixo:
+
+```toml
+SUPABASE_READONLY_DB_URL = "host=HOST_EXATO_DO_SESSION_POOLER port=5432 dbname=postgres user=anp_painel.REFERENCIA_DO_PROJETO password=SENHA_DO_LEITOR sslmode=require"
+```
+
+O exemplo pressupõe senha sem espaços/aspas; outros valores precisam do escape próprio do libpq, ou de codificação percentual ao usar uma URI. Se houver falha de autenticação, confira usuário/senha do leitor e referência do projeto. Se houver erro de tabela ausente/permissão, a conexão já foi estabelecida: confira o projeto, as tabelas publicadas e os privilégios do leitor. Não é possível confirmar a causa apenas pela classe genérica `OperationalError`; a compatibilidade IPv4/IPv6 é uma hipótese a verificar a partir do erro da hospedagem.
+
+Referência: [conexões diretas e Session pooler no Supabase](https://supabase.com/docs/guides/database/connecting-to-postgres).
+
 ## Iniciar
 
 Na raiz do projeto, usando o Python com dependências instaladas:
