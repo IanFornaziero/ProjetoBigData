@@ -1,0 +1,10 @@
+CREATE INDEX ON dw.dim_localidade (fk_endr);
+CREATE INDEX ON dw.fato_preco_combustivel (fk_combustivel);
+CREATE INDEX ON dw.fato_preco_combustivel (fk_local);
+CREATE INDEX ON dw.fato_preco_combustivel (fk_revenda);
+CREATE INDEX ON dw.fato_preco_combustivel (fk_bandeira);
+CREATE INDEX ON dw.fato_preco_combustivel (fk_tempo);
+CREATE INDEX ON dw.fato_preco_combustivel (ano_origem,data_coleta);
+CREATE INDEX ON dw.dim_localidade (estado,municipio);
+CREATE INDEX ON dw.agg_precos_uf_ano (ano,estado_sigla,produto);
+CREATE INDEX ON dw.agg_precos_bandeira (ano,estado_sigla,produto);

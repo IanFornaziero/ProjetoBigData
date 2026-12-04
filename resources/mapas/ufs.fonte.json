@@ -1,0 +1,5 @@
+{
+  "url": "https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?formato=application%2Fvnd.geo%2Bjson&qualidade=minima&intrarregiao=UF",
+  "download_utc": "2026-11-15T23:09:06.845479+00:00",
+  "sha256": "07c671aa87aa1ab296c446de6294df9827112782537b996c0a160284907e7c0f"
+}

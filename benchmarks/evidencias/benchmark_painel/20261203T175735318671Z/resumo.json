@@ -1,0 +1,72 @@
+{
+  "status": "concluido",
+  "segundos": 11.171336000028532,
+  "metodo": "Cliente sem cache Streamlit; ordem alternada; cache do servidor/SO não limpo; RAM início/fim; latência de rede incluída",
+  "copia_historica": true,
+  "grupos": [
+    {
+      "consulta": "anual",
+      "tecnologia": "mongodb_atlas",
+      "linhas": 1503,
+      "repeticoes": 5,
+      "mediana_s": 0.0432509999955073,
+      "desvio_padrao_s": 0.005253095558290001
+    },
+    {
+      "consulta": "anual",
+      "tecnologia": "supabase",
+      "linhas": 1503,
+      "repeticoes": 5,
+      "mediana_s": 0.1649675999651663,
+      "desvio_padrao_s": 0.06752995555492217
+    },
+    {
+      "consulta": "qualidade",
+      "tecnologia": "mongodb_atlas",
+      "linhas": 1503,
+      "repeticoes": 5,
+      "mediana_s": 0.04018750000977889,
+      "desvio_padrao_s": 0.002548736401879166
+    },
+    {
+      "consulta": "qualidade",
+      "tecnologia": "supabase",
+      "linhas": 1503,
+      "repeticoes": 5,
+      "mediana_s": 0.16352420003386214,
+      "desvio_padrao_s": 0.06328627567895301
+    },
+    {
+      "consulta": "anual",
+      "tecnologia": "mongodb_atlas",
+      "linhas": 13573,
+      "repeticoes": 5,
+      "mediana_s": 0.19382600003154948,
+      "desvio_padrao_s": 0.052426079172975135
+    },
+    {
+      "consulta": "anual",
+      "tecnologia": "supabase",
+      "linhas": 13573,
+      "repeticoes": 5,
+      "mediana_s": 0.3139930999604985,
+      "desvio_padrao_s": 0.018222023442693913
+    },
+    {
+      "consulta": "qualidade",
+      "tecnologia": "mongodb_atlas",
+      "linhas": 13573,
+      "repeticoes": 5,
+      "mediana_s": 0.16717490000883117,
+      "desvio_padrao_s": 0.01584716857762891
+    },
+    {
+      "consulta": "qualidade",
+      "tecnologia": "supabase",
+      "linhas": 13573,
+      "repeticoes": 5,
+      "mediana_s": 0.3170960000134073,
+      "desvio_padrao_s": 0.012389841542450599
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+psycopg[binary]>=3.2,<4
+pymongo>=4.10,<5
+python-dotenv>=1,<2
+sqlglot>=26,<40
+psutil>=6,<8
+pyarrow>=17,<27

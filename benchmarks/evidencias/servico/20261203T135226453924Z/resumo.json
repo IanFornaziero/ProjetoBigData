@@ -1,0 +1,13 @@
+{
+  "status": "falha",
+  "fase": "postgres",
+  "classe_erro": "FileNotFoundError",
+  "segundos": 34.415658099984284,
+  "amostras": 34,
+  "metodo": "CPU do processo cliente em % de um núcleo e RAM RSS; não mede servidores remotos",
+  "cpu_pct_medio": 6.611764705882353,
+  "cpu_pct_maximo": 37.3,
+  "ram_bytes_medio": 91439706.35294117,
+  "ram_bytes_maximo": 100741120,
+  "copia_historica": true
+}

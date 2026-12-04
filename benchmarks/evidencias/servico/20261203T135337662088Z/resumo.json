@@ -1,0 +1,113 @@
+{
+  "status": "concluido",
+  "fase": "mongo",
+  "segundos": 1109.4889766999986,
+  "amostras": 1098,
+  "metodo": "CPU do processo cliente em % de um núcleo e RAM RSS; não mede servidores remotos",
+  "cpu_pct_medio": 1.3112021857923497,
+  "cpu_pct_maximo": 43.2,
+  "ram_bytes_medio": 79236194.856102,
+  "ram_bytes_maximo": 114814976,
+  "copia_historica": true,
+  "postgres": {
+    "consultas": {
+      "1": {
+        "linhas": 40,
+        "segundos": 0.1814206000417471
+      },
+      "2": {
+        "linhas": 8,
+        "segundos": 0.15108630002941936
+      },
+      "3": {
+        "linhas": 61,
+        "segundos": 0.14550479996250942
+      },
+      "4": {
+        "linhas": 518,
+        "segundos": 0.4434828000376001
+      },
+      "5": {
+        "linhas": 8,
+        "segundos": 0.14740370004437864
+      },
+      "6": {
+        "linhas": 16,
+        "segundos": 0.2579449000186287
+      },
+      "7": {
+        "linhas": 8,
+        "segundos": 0.16966659994795918
+      },
+      "8": {
+        "linhas": 16,
+        "segundos": 0.34261970000807196
+      },
+      "9": {
+        "linhas": 349,
+        "segundos": 0.16433729999698699
+      },
+      "10": {
+        "linhas": 8,
+        "segundos": 0.17201060004299507
+      }
+    },
+    "database_bytes": 49739443,
+    "dw_bytes": "38305792"
+  },
+  "mongo": {
+    "consultas": {
+      "3": {
+        "linhas": 61,
+        "segundos": 0.11752949998481199,
+        "tipo": "pipeline_nativo"
+      },
+      "4": {
+        "linhas": 518,
+        "segundos": 0.4585493000340648,
+        "tipo": "pipeline_nativo"
+      },
+      "5": {
+        "linhas": 8,
+        "segundos": 0.029818000039085746,
+        "tipo": "pipeline_nativo"
+      },
+      "6": {
+        "linhas": 16,
+        "segundos": 0.12404620001325384,
+        "tipo": "pipeline_nativo"
+      },
+      "7": {
+        "linhas": 8,
+        "segundos": 0.06868460000259802,
+        "tipo": "pipeline_nativo"
+      },
+      "10": {
+        "linhas": 8,
+        "segundos": 0.1953141000121832,
+        "tipo": "pipeline_nativo"
+      },
+      "1": {
+        "linhas": 40,
+        "tipo": "materializado_spark"
+      },
+      "2": {
+        "linhas": 8,
+        "tipo": "materializado_spark"
+      },
+      "8": {
+        "linhas": 16,
+        "tipo": "materializado_spark"
+      },
+      "9": {
+        "linhas": 349,
+        "tipo": "materializado_spark"
+      }
+    },
+    "data_bytes": 112785823,
+    "storage_bytes": 41353216,
+    "index_bytes": 12238848
+  },
+  "postgres_carga_s": 32.62170099996729,
+  "mongo_carga_s": 1071.120186599961
+}

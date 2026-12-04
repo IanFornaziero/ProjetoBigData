@@ -1,0 +1,66 @@
+# Dados e pacotes derivados: regenerados pelo pipeline.
+/data/
+
+# Relatórios operacionais. As métricas de avaliação ficam em benchmarks/evidencias.
+/reports/**
+!/reports/validacao.md
+!/reports/dicionario_dados.md
+!/reports/metodologia_analise.md
+!/reports/metodologia_tratamento.md
+!/reports/metodologia_visualizacoes.md
+!/reports/.gitkeep
+/.validation/
+
+# Ambientes, bytecode e caches.
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Credenciais e configurações pessoais; manter apenas o exemplo seguro.
+.env*
+!.env.example
+.streamlit/secrets*.toml*
+*.key
+*.pem
+*.p12
+*.pfx
+.aws/
+.codex/
+.agents/
+
+# Estado local de Hadoop/Spark/Hive e temporários.
+metastore_db/
+spark-warehouse/
+derby.log
+derby.log.*
+*.log
+*.log.*
+*.part
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Editor e sistema operacional.
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Coisas que fiz para mim, não vão para o git.
+paraIan/
+
+# Mantidos: código, notebooks, SQL, diagramas, PDFs, mapas e benchmarks.

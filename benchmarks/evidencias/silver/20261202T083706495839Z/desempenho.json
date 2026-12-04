@@ -1,0 +1,22 @@
+{
+  "status": "falha",
+  "inicio_utc": "2026-12-02T08:37:06.498030+00:00",
+  "metodo": "docker stats de todos os serviços Compose; RAM sem cache conforme CLI Linux; 100% CPU = um núcleo; média ponderada e máximo amostrado",
+  "intervalo_s": 2,
+  "limite_s": 1800,
+  "codigo_saida": 124,
+  "segundos": 1810.900818700029,
+  "amostras": 436,
+  "cpu_media_pct": 125.75778968551413,
+  "ram_media_bytes": 3669052184.463503,
+  "cpu_max_pct": 393.88,
+  "ram_max_bytes": 4076146262.0160003,
+  "cobertura_monitor": "amostrada",
+  "eventos_disponiveis": true,
+  "tarefas_tentativas": 645,
+  "estagios_com_tarefas": 550,
+  "shuffle_read_bytes": 2045380503,
+  "shuffle_write_bytes": 2045380503,
+  "executor_run_time_ms": 1360644,
+  "copia_historica": true
+}

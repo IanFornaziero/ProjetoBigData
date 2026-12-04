@@ -1,0 +1,26 @@
+# Usar junto com docker-compose.yml, nunca isoladamente.
+# Limites somados: 5632 MiB = 5,5 GiB. Reserve até 7 GB para a VM WSL.
+x-leve: &leve
+  YARN_MEMORY_MB: '1024'
+  YARN_VCORES: '1'
+services:
+  namenode:
+    mem_limit: 512m
+    environment: *leve
+  resourcemanager:
+    mem_limit: 512m
+    environment: *leve
+  worker1:
+    mem_limit: 1792m
+    cpus: 1
+    environment: *leve
+  worker2:
+    mem_limit: 1792m
+    cpus: 1
+    environment: *leve
+  client:
+    mem_limit: 1g
+    cpus: 1
+    environment: *leve
+    volumes:
+      - ./hdfs/spark-defaults-leve.conf:/opt/spark/conf/spark-defaults.conf:ro

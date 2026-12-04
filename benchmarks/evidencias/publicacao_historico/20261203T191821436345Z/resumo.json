@@ -1,0 +1,10 @@
+{
+  "status": "concluido",
+  "fase": "validado",
+  "segundos": 288.4529696999816,
+  "cpu_pct_maximo": 49.6,
+  "cpu_pct_medio": 1.6880701754385965,
+  "ram_bytes_maximo": 82247680,
+  "ram_bytes_medio": 57969883.17192982,
+  "copia_historica": true
+}

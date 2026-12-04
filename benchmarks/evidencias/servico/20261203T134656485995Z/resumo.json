@@ -1,0 +1,12 @@
+{
+  "status": "concluido",
+  "fase": "conexoes",
+  "segundos": 4.352747099997941,
+  "amostras": 4,
+  "metodo": "CPU do processo cliente em % de um núcleo e RAM RSS; não mede servidores remotos",
+  "cpu_pct_medio": 18.35,
+  "cpu_pct_maximo": 31.4,
+  "ram_bytes_medio": 49392640.0,
+  "ram_bytes_maximo": 59932672,
+  "copia_historica": true
+}

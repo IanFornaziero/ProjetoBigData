@@ -1,0 +1,10 @@
+{
+  "status": "encerrado",
+  "metodo": "CPU/RSS do processo Streamlit local; não mede servidores remotos",
+  "segundos": 5023.867132099986,
+  "cpu_pct_medio": 0.0,
+  "cpu_pct_maximo": 0.0,
+  "ram_bytes_medio": 2940220.8357256777,
+  "ram_bytes_maximo": 4222976,
+  "copia_historica": true
+}

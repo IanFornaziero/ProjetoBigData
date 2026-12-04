@@ -1,0 +1,5 @@
+# Copie/mescle estas opções em %USERPROFILE%\.wslconfig no Windows.
+# Não substitua configurações existentes sem revisá-las.
+[wsl2]
+memory=7GB
+swap=4GB

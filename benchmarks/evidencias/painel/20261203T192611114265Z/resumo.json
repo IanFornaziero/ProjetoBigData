@@ -1,0 +1,5 @@
+{
+  "status": "executando",
+  "metodo": "CPU/RSS do processo Streamlit local; não mede servidores remotos",
+  "copia_historica": true
+}
